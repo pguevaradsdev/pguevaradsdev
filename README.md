@@ -96,8 +96,6 @@ Passionate about programming, Linux, databases, and AI. My goal is to build soli
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0066FF,50:190038,100:050505&height=120&section=footer"/>
-
-<img src="https://komarev.com/ghpvc/?username=YOUR_USERNAME&style=for-the-badge&color=190038&label=PROFILE+VIEWS"/>
+<img width="100%" src="./banner.svg" alt="Pablo Guevara Banner" />
 
 </div>
